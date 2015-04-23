@@ -1,0 +1,1 @@
+The chart app makes use of the owncloud cron, if that cron doesn't run, the chart will not fill up with data. You could setup the cron accordingly: https://doc.owncloud.org/server/8.0/admin_manual/configuration_server/background_jobs_configuration.html I would suggest using the owncloud "cron" setup.
