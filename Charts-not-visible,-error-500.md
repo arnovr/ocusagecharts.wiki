@@ -13,7 +13,7 @@ bower install
 
 This should install c3 and d3 into the javascript directory.
 
-Bower is a package manager for javascript stuff ( http://bower.io )
+Bower is a package manager for javascript ( http://bower.io )
 
 ### Solution 2:
 External dependencies are not included in github repo. Please download the latest version of d3 and c3.
