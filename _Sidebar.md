@@ -1,4 +1,4 @@
-# Owncloud usage statistics
+## Owncloud usage statistics
 
 [**Getting started**](https://github.com/arnovr/ocusagecharts/wiki/Getting-started)
 
