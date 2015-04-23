@@ -1,2 +1,2 @@
-This application is from the base up designed for Owncloud 7. 
-ocUsageCharts gives the ability to display various statistics about your users within owncloud. These statistics include storage usage charts and activities charts.
+# What is ocUsageCharts?
+ocUsageCharts is an application for owncloud 7 and 8. This application gives you the ability to display various statistics about your users within owncloud. These statistics include storage usage charts and activities charts.
