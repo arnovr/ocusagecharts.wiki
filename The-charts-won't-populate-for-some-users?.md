@@ -1,0 +1,1 @@
+By default a user had to been logged in and open the charts app to be tracked. You could add all users to your charts by running the following command on your server ./occ ocusagecharts:createdefaultcharts Pay attention, this adds ALL owncloud users to the charts application! The charts app is not designed for many users! ( will be in the future )
