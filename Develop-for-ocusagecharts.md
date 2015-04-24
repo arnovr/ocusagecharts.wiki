@@ -1,10 +1,10 @@
 ## Starting with development.
-Step 1:
+**Step 1**:
 Fork the ocusagecharts repository, and clone it on your machine. In this example i am using my repository
 
 ```git clone https://github.com/arnovr/ocusagecharts.git```
 
-Step 2:
+**Step 2**:
 To start developing you need a local working owncloud box. 
 By using vagrant this will be setup for you, the command:
 
